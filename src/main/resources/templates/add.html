@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<link rel="stylesheet" href="/style.css">
+
+
+<meta charset="UTF-8">
+<title>追加画面</title>
+</head>
+<body>
+	<div class="form-box">
+	<h2>新たなタスクを追加</h2>
+
+	
+	    <form id="addForm" action="/add" method="post">
+	        <label>ユーザー</label>
+	        <input type="text" name="user" required>
+
+	        <label>期限</label>
+	        <input type="date" name="deadline" required>
+
+	        <label>タスク内容</label>
+	        <textarea name="content" required></textarea>
+	    </form>
+	</div>
+
+	<div class="btn-add-submit">
+	    <button type="submit" form="addForm">タスク追加</button>
+	</div>
+
+
+
+</body>
+</html>

@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<link rel="stylesheet" href="/style.css">
+
+<meta charset="UTF-8">
+<title>一覧画面</title>
+</head>
+<body>
+	<h2>みんなのタスクボード</h2>
+
+	<table>
+	    <tr>
+	        <th>番号</th>
+	        <th>ユーザー</th>
+	        <th>期限</th>
+	        <th>タスク内容</th>
+	    </tr>
+
+		<tr th:each="task : ${todoList}">
+	        <td th:text="${task.id}"></td>
+	        <td th:text="${task.user}"></td>
+	        <td th:text="${task.deadline}"></td>
+	        <td th:text="${task.content}"></td>
+	    </tr>
+	</table>
+	<div class="btn-wrapper">
+	    <div class="btn-left">
+	        <a href="/today">今日のタスクのみ表示</a>
+	        <a href="/sort">期限が短い順でソート</a>
+	    </div>
+
+	    <div class="btn-right">
+	        <a href="/add">タスク追加</a>
+	    </div>
+	</div>
+
+
+</body>
+</html>

@@ -1,0 +1,95 @@
+@charset "UTF-8";
+h2 {
+    font-size: 24px;
+    font-weight: bold;
+    margin-bottom: 20px;
+	text-align: center;
+}
+
+table {
+    width: 80%;
+	margin: 20px auto;  
+	border-collapse: collapse;
+}
+
+th, td {
+    border: 1px solid #000; 
+    padding: 8px 12px;
+}
+
+th {
+    background-color: #f2f2f2;
+    font-weight: bold;
+}
+.btn-wrapper {
+	width: 80%;
+	margin: 20px auto;
+    display: flex;
+    justify-content: space-between; /* 左右に分ける */
+    align-items: center; /* 縦位置を揃える */
+   
+}
+
+.btn-left a,
+.btn-right a {
+    display: inline-block;
+    padding: 8px 12px;
+    background-color: #87CEFA; 
+    color: black;
+    text-decoration: none;
+    margin-right: 10px;
+}
+
+
+.form-box form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+	align-items: flex-end;
+	
+}
+
+
+.form-box {
+    width: 450px;
+    margin: 0 auto;  
+    padding: 20px 40px;
+    border: 2px solid #000; /* ← 黒線で囲う */
+    background-color: #fff;
+	box-sizing: border-box;
+}
+
+
+label {
+	width: 100px;
+	text-align: left;
+    font-weight: bold;
+}
+
+input, textarea {
+	width: 200px;
+	margin-left: auto;
+    padding: 6px;
+    font-size: 14px;
+	box-sizing: border-box;
+}
+textarea {
+    min-width: 0; 
+}
+
+.btn-add-submit {
+	width: 450px;
+	margin: 20px auto; 
+    text-align: right;   /* ← 右端に寄せる */
+    
+ 
+}
+
+.btn-add-submit button {
+    padding: 8px 12px;
+    background-color: #87CEFA;
+    border: none;
+    cursor: pointer;
+}
+
+
